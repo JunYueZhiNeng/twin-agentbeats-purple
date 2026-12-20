@@ -24,6 +24,7 @@ This repository contains the **competition adapter**, not the private TwinAgent 
 - `packages/twin-agentbeats-purple/agentbeats/` — domain preflight and full-set scenario templates.
 - `packages/twin-agent-core/` — minimal public action, egress, and normalization runtime copied into the image.
 - `Dockerfile` — pinned, non-root production image build from the repository root.
+- `amber-manifest.json5` — AgentBeats/Amber runtime manifest; only the API key is required at submission, while model and endpoint have explicit public defaults.
 - `SBOM.cdx.json`, `SHA256SUMS`, `RELEASE_MANIFEST.json` — generated release inventory and integrity metadata.
 
 ## Requirements

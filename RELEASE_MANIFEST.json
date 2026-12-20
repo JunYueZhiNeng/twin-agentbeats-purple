@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "@ssj/twin-agentbeats-purple",
   "version": "0.2.0",
-  "generated_at": "2026-12-20T17:19:51.408Z",
+  "generated_at": "2026-12-20T17:26:32.602Z",
   "status": "source_release_candidate_not_official_submission",
   "official_leaderboard_result": null,
   "registration_required": true,
@@ -64,13 +64,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 7402,
-      "sha256": "845405c53d851691a5c34ad1fbc437d744db5e751f5ea9567b35e707a4507931"
+      "bytes": 7566,
+      "sha256": "a025379b8691b945e626a0698c892bf4bc6c2b90eafbc5fe53f452cc43622167"
     },
     {
       "path": "SBOM.cdx.json",
       "bytes": 1806,
-      "sha256": "e788b7aaf74afba9551ebe41e9dee25c89fe2e2f180744cd8e24e68f58ce7113"
+      "sha256": "1a8fa959cdd4195f7cd95d1ec48f779a0ee111e16e677d2e58d4b9e16bd85dd3"
     },
     {
       "path": "SECURITY.md",
@@ -81,6 +81,11 @@
       "path": "TRADEMARKS.md",
       "bytes": 688,
       "sha256": "1f354e2bee01cf4468a549430e5467536f9b3fb25fa0f9cf5dc55ff15954a3a5"
+    },
+    {
+      "path": "amber-manifest.json5",
+      "bytes": 1241,
+      "sha256": "eb5b39743ef1edf31162148c797f5f393c88697a1e9b1814cef59786eed23296"
     },
     {
       "path": "packages/twin-agent-core/package.json",
@@ -189,8 +194,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/README.md",
-      "bytes": 7402,
-      "sha256": "845405c53d851691a5c34ad1fbc437d744db5e751f5ea9567b35e707a4507931"
+      "bytes": 7566,
+      "sha256": "a025379b8691b945e626a0698c892bf4bc6c2b90eafbc5fe53f452cc43622167"
     },
     {
       "path": "packages/twin-agentbeats-purple/SECURITY.md",
@@ -211,6 +216,11 @@
       "path": "packages/twin-agentbeats-purple/agentbeats/scenario.full.toml",
       "bytes": 566,
       "sha256": "9e8adb6bac9675413526d1e5af17e05dda7a0ceb90c65960f0b8f5be52201c29"
+    },
+    {
+      "path": "packages/twin-agentbeats-purple/amber-manifest.json5",
+      "bytes": 1241,
+      "sha256": "eb5b39743ef1edf31162148c797f5f393c88697a1e9b1814cef59786eed23296"
     },
     {
       "path": "packages/twin-agentbeats-purple/ci/release-gate.yml",
@@ -269,8 +279,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/scripts/prepare-public-release.js",
-      "bytes": 11136,
-      "sha256": "19a992ee05c45f87556a76c075fc2c216f299aa6c5f8bc4606a8d7c0e67a3753"
+      "bytes": 11160,
+      "sha256": "d4fcad6e83ea5595f7ab3ed76aa1ac5f0db0083b34976ce171f9c72ce77e4fd6"
     },
     {
       "path": "packages/twin-agentbeats-purple/scripts/run-official-preflight.js",

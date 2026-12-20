@@ -1,0 +1,41 @@
+{
+  manifest_version: "0.1.0",
+  config_schema: {
+    type: "object",
+    properties: {
+      openai_api_key: { type: "string", secret: true },
+      openai_model: { type: "string", default: "qwen4-max" },
+      openai_base_url: {
+        type: "string",
+        default: "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      },
+      openai_timeout_ms: { type: "integer", minimum: 1000, default: 90000 },
+    },
+    required: ["openai_api_key"],
+    additionalProperties: false,
+  },
+  program: {
+    image: "ghcr.io/junyuezhineng/twin-agentbeats-purple:0.2.0",
+    entrypoint: "node packages/twin-agentbeats-purple/src/server.js --host 0.0.0.0 --port 9009",
+    env: {
+      OPENAI_API_KEY: "${config.openai_api_key}",
+      OPENAI_MODEL: "${config.openai_model}",
+      OPENAI_BASE_URL: "${config.openai_base_url}",
+      OPENAI_TIMEOUT_MS: "${config.openai_timeout_ms}",
+      TWIN_INTERACTION_MODE: "solo",
+    },
+    network: {
+      endpoints: [
+        { name: "a2a_endpoint", port: 9009 },
+      ],
+    },
+  },
+  provides: {
+    a2a: { kind: "a2a", endpoint: "a2a_endpoint" },
+  },
+  exports: { a2a: "a2a" },
+  metadata: {
+    repository: "https://github.com/JunYueZhiNeng/twin-agentbeats-purple",
+    release: "0.2.0",
+  },
+}

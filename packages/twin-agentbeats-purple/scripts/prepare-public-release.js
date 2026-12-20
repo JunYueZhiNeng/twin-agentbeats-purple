@@ -109,7 +109,7 @@ function main() {
     copyFromSource(path.join(PUBLIC_RELATIVE, name), name)
     copyFromSource(path.join(PUBLIC_RELATIVE, name), path.join(PUBLIC_RELATIVE, name))
   }
-  for (const name of ['Dockerfile', '.dockerignore', '.gitignore']) {
+  for (const name of ['Dockerfile', '.dockerignore', '.gitignore', 'amber-manifest.json5']) {
     copyFromSource(path.join(PUBLIC_RELATIVE, name), name)
     copyFromSource(path.join(PUBLIC_RELATIVE, name), path.join(PUBLIC_RELATIVE, name))
   }
