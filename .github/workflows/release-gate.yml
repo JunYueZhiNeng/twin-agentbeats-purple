@@ -57,6 +57,13 @@ jobs:
           test "$(docker inspect --format '{{.Config.User}}' twinagent-purple)" = '10001:10001'
           docker run --rm --entrypoint node "$IMAGE_LOCAL" -e "const fs=require('fs'); if(process.getuid()!==10001) throw Error('unexpected uid'); for(const p of ['/app/.env','/app/packages/twin-agentbeats-purple/.env']) if(fs.existsSync(p)) throw Error('env file in image'); console.log('image_boundary_ok uid='+process.getuid())"
 
+      - name: Collect container diagnostics
+        if: always()
+        run: |
+          docker ps -a --filter name=twinagent-purple
+          docker logs twinagent-purple || true
+          docker inspect --format '{{json .State}}' twinagent-purple || true
+
       - name: Stop verification container
         if: always()
         run: docker stop twinagent-purple || true
