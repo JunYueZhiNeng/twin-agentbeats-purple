@@ -36,7 +36,15 @@ jobs:
 
       - name: Start hardened container with non-secret fixture configuration
         run: |
-          docker run --rm -d --name twinagent-purple             --read-only --tmpfs /tmp:rw,noexec,nosuid,size=16m             --cap-drop ALL --security-opt no-new-privileges             --pids-limit 128 --memory 512m             -e OPENAI_API_KEY=github-actions-fixture-only             -e OPENAI_BASE_URL=https://example.com/v1             -e OPENAI_MODEL=fixture-not-used-for-a-model-call             -p 127.0.0.1:9009:9009             "$IMAGE_LOCAL"
+          docker run --rm -d --name twinagent-purple \
+            --read-only --tmpfs /tmp:rw,noexec,nosuid,size=16m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --pids-limit 128 --memory 512m \
+            -e OPENAI_API_KEY=github-actions-fixture-only \
+            -e OPENAI_BASE_URL=https://example.com/v1 \
+            -e OPENAI_MODEL=fixture-not-used-for-a-model-call \
+            -p 127.0.0.1:9009:9009 \
+            "$IMAGE_LOCAL"
 
       - name: Verify health, agent card, user, and image boundary
         run: |
