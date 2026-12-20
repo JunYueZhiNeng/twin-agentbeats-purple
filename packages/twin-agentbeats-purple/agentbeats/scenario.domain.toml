@@ -1,0 +1,15 @@
+# Domain-only debug scenario. This is not a comparable full leaderboard submission.
+[green_agent]
+agentbeats_id = "019d4567-5114-7310-ad51-487217436b99"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}" }
+
+[[participants]]
+agentbeats_id = "REPLACE_AFTER_REGISTRATION"
+name = "agent"
+agent_name = "TwinAgent-Policy-Purple-Preflight"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", OPENAI_MODEL = "${OPENAI_MODEL}", OPENAI_BASE_URL = "${OPENAI_BASE_URL}" }
+
+[config]
+scenario_scope = "domain"
+scenario_domain = "retail"
+concurrency = 1

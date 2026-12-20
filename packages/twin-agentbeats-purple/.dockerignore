@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/*.log
+**/*.wav
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/reports
+**/evidence
+**/release-output
+**/.DS_Store

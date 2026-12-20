@@ -1,0 +1,10 @@
+TwinAgent AgentBeats Purple
+Copyright 2026 安庆市君岳智能科技有限公司
+
+This distribution contains a public competition adapter and a minimal
+model-independent security runtime. It does not contain the private
+TwinAgent mother agent, production memory, production model routing,
+customer data, credentials, or internal operations tooling.
+
+The Pi-Bench policy clause catalog is derived solely from public benchmark
+policy metadata. Pi-Bench and AgentBeats retain their own respective rights.

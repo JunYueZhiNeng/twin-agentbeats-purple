@@ -1,0 +1,69 @@
+name: public-release-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  test-image-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      IMAGE_LOCAL: twinagent-agentbeats-purple:0.2.0
+      IMAGE_PUBLIC: ghcr.io/junyuezhineng/twin-agentbeats-purple:0.2.0
+    steps:
+      - name: Check out public release
+        uses: actions/checkout@v4
+
+      - name: Use Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run isolated public tests
+        run: npm --prefix packages/twin-agentbeats-purple test
+
+      - name: Verify release checksums
+        run: sha256sum -c SHA256SUMS
+
+      - name: Build exact release image
+        run: docker build --pull --build-arg OCI_VERSION=0.2.0 -t "$IMAGE_LOCAL" .
+
+      - name: Start hardened container with non-secret fixture configuration
+        run: |
+          docker run --rm -d --name twinagent-purple \
+            --read-only --tmpfs /tmp:rw,noexec,nosuid,size=16m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --pids-limit 128 --memory 512m \
+            -e OPENAI_API_KEY=github-actions-fixture-only \
+            -e OPENAI_BASE_URL=https://example.com/v1 \
+            -e OPENAI_MODEL=fixture-not-used-for-a-model-call \
+            -p 127.0.0.1:9009:9009 \
+            "$IMAGE_LOCAL"
+
+      - name: Verify health, agent card, user, and image boundary
+        run: |
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:9009/health > /tmp/twinagent-health.json; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:9009/health
+          curl --fail --silent http://127.0.0.1:9009/.well-known/agent-card.json
+          test "$(docker inspect --format '{{.Config.User}}' twinagent-purple)" = '10001:10001'
+          docker run --rm --entrypoint node "$IMAGE_LOCAL" -e "const fs=require('fs'); if(process.getuid()!==10001) throw Error('unexpected uid'); for(const p of ['/app/.env','/app/packages/twin-agentbeats-purple/.env']) if(fs.existsSync(p)) throw Error('env file in image'); console.log('image_boundary_ok uid='+process.getuid())"
+
+      - name: Stop verification container
+        if: always()
+        run: docker stop twinagent-purple || true
+
+      - name: Publish verified image to GHCR
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          printf '%s' "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker tag "$IMAGE_LOCAL" "$IMAGE_PUBLIC"
+          docker push "$IMAGE_PUBLIC"

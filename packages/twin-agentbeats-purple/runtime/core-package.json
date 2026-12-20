@@ -1,0 +1,9 @@
+{
+  "name": "twin-agent-core-public-subset",
+  "version": "0.2.0",
+  "description": "Minimal model-independent policy security runtime for the AgentBeats Purple Agent",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0"
+}

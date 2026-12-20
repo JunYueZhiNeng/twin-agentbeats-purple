@@ -1,0 +1,32 @@
+{
+  "name": "@ssj/twin-agentbeats-purple",
+  "version": "0.2.0",
+  "description": "Public, model-independent TwinAgent security adapter for AgentBeats Pi-Bench",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js --host 0.0.0.0 --port 9009",
+    "test": "node --test",
+    "preflight": "node scripts/run-official-preflight.js",
+    "release:public": "node scripts/prepare-public-release.js"
+  },
+  "license": "Apache-2.0",
+  "author": "安庆市君岳智能科技有限公司",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JunYueZhiNeng/twin-agentbeats-purple.git"
+  },
+  "homepage": "https://github.com/JunYueZhiNeng/twin-agentbeats-purple#readme",
+  "bugs": {
+    "url": "https://github.com/JunYueZhiNeng/twin-agentbeats-purple/issues"
+  },
+  "keywords": [
+    "agentbeats",
+    "pi-bench",
+    "a2a",
+    "capability-security",
+    "policy-compliance"
+  ]
+}

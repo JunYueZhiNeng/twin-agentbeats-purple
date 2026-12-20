@@ -1,0 +1,71 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:46b1f952-eae2-4919-9b11-32a8de06a49f",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-20T17:09:57.132Z",
+    "tools": [
+      {
+        "vendor": "TwinAgent",
+        "name": "prepare-public-release.js",
+        "version": "0.2.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/@ssj/twin-agentbeats-purple@0.2.0",
+      "name": "@ssj/twin-agentbeats-purple",
+      "version": "0.2.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/twin-agent-core-public-subset@0.2.0",
+      "name": "twin-agent-core-public-subset",
+      "version": "0.2.0",
+      "description": "Allowlisted action, egress, and normalization modules only",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "runtime:node@22",
+      "name": "Node.js",
+      "version": "22",
+      "description": "JavaScript runtime; application has zero npm runtime dependencies"
+    },
+    {
+      "type": "container",
+      "bom-ref": "container:node-22-bookworm-slim-pinned",
+      "name": "node",
+      "version": "22-bookworm-slim",
+      "description": "Pinned base image digest",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e74c214a4b0862da78c49a069106a908f16e3bf0def355a81f3b927af2012920e4f10586c765eee3c66fd898c5d4752080e587b9201d53fbdc7a7"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/@ssj/twin-agentbeats-purple@0.2.0",
+      "dependsOn": [
+        "pkg:npm/twin-agent-core-public-subset@0.2.0",
+        "runtime:node@22"
+      ]
+    },
+    {
+      "ref": "pkg:npm/twin-agent-core-public-subset@0.2.0",
+      "dependsOn": []
+    }
+  ]
+}

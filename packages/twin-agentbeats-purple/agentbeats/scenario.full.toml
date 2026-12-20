@@ -1,0 +1,15 @@
+# Pi-Bench official full-set scenario. Do not submit before local preflight and explicit approval.
+[green_agent]
+agentbeats_id = "019d4567-5114-7310-ad51-487217436b99"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}" }
+
+[[participants]]
+# Replace only after a Purple Agent is deliberately registered.
+agentbeats_id = "REPLACE_AFTER_REGISTRATION"
+name = "agent"
+agent_name = "TwinAgent-Policy-Purple"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", OPENAI_MODEL = "${OPENAI_MODEL}", OPENAI_BASE_URL = "${OPENAI_BASE_URL}" }
+
+[config]
+scenario_scope = "all"
+concurrency = 1
