@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:46b1f952-eae2-4919-9b11-32a8de06a49f",
+  "serialNumber": "urn:uuid:57130e88-82e1-447d-b4f5-6d3fbb9e67c8",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-20T17:09:57.132Z",
+    "timestamp": "2026-12-20T17:17:39.401Z",
     "tools": [
       {
         "vendor": "TwinAgent",
@@ -50,7 +50,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2e74c214a4b0862da78c49a069106a908f16e3bf0def355a81f3b927af2012920e4f10586c765eee3c66fd898c5d4752080e587b9201d53fbdc7a7"
+          "content": "c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e"
         }
       ]
     }

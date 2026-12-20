@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "@ssj/twin-agentbeats-purple",
   "version": "0.2.0",
-  "generated_at": "2026-12-20T17:09:57.132Z",
+  "generated_at": "2026-12-20T17:17:39.401Z",
   "status": "source_release_candidate_not_official_submission",
   "official_leaderboard_result": null,
   "registration_required": true,
@@ -49,8 +49,8 @@
     },
     {
       "path": "Dockerfile",
-      "bytes": 1668,
-      "sha256": "681752a024db4e737f8087d2724e2c18be88da9a802d5518eab4e84962d34444"
+      "bytes": 1614,
+      "sha256": "44d417552d54236a1cdec844ced06d5e4f21ee416ff42165c2161279d03f371e"
     },
     {
       "path": "LICENSE",
@@ -69,8 +69,8 @@
     },
     {
       "path": "SBOM.cdx.json",
-      "bytes": 1860,
-      "sha256": "3a25740d317339fd5d78244a264569f4235eaa4fca74684e62afff2c12509e87"
+      "bytes": 1806,
+      "sha256": "7278b969859e2affe8ca466869c06ca00c05bb21636f15576ec06d7be4aba527"
     },
     {
       "path": "SECURITY.md",
@@ -174,8 +174,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/Dockerfile",
-      "bytes": 1668,
-      "sha256": "681752a024db4e737f8087d2724e2c18be88da9a802d5518eab4e84962d34444"
+      "bytes": 1614,
+      "sha256": "44d417552d54236a1cdec844ced06d5e4f21ee416ff42165c2161279d03f371e"
     },
     {
       "path": "packages/twin-agentbeats-purple/LICENSE",
@@ -269,8 +269,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/scripts/prepare-public-release.js",
-      "bytes": 11190,
-      "sha256": "cdb57d74c9476ed79e2ff836893c761fe1544d017b345a27274c9312056bd429"
+      "bytes": 11136,
+      "sha256": "19a992ee05c45f87556a76c075fc2c216f299aa6c5f8bc4606a8d7c0e67a3753"
     },
     {
       "path": "packages/twin-agentbeats-purple/scripts/run-official-preflight.js",

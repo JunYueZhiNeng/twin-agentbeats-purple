@@ -1,4 +1,4 @@
-FROM node:22-bookworm-slim@sha256:2e74c214a4b0862da78c49a069106a908f16e3bf0def355a81f3b927af2012920e4f10586c765eee3c66fd898c5d4752080e587b9201d53fbdc7a7
+FROM node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
 
 ARG OCI_VERSION=0.2.0
 LABEL org.opencontainers.image.title="TwinAgent AgentBeats Purple" \

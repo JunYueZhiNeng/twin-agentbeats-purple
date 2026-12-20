@@ -170,7 +170,7 @@ function main() {
         type: 'container', 'bom-ref': 'container:node-22-bookworm-slim-pinned',
         name: 'node', version: '22-bookworm-slim',
         description: 'Pinned base image digest',
-        hashes: [{ alg: 'SHA-256', content: '2e74c214a4b0862da78c49a069106a908f16e3bf0def355a81f3b927af2012920e4f10586c765eee3c66fd898c5d4752080e587b9201d53fbdc7a7' }]
+        hashes: [{ alg: 'SHA-256', content: 'c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e' }]
       }
     ],
     dependencies: [
