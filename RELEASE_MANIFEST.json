@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "@ssj/twin-agentbeats-purple",
   "version": "0.2.0",
-  "generated_at": "2026-12-20T17:17:39.401Z",
+  "generated_at": "2026-12-20T17:19:51.408Z",
   "status": "source_release_candidate_not_official_submission",
   "official_leaderboard_result": null,
   "registration_required": true,
@@ -29,8 +29,8 @@
     },
     {
       "path": ".github/workflows/release-gate.yml",
-      "bytes": 2703,
-      "sha256": "c90cc9f96c01aefb3a296636decd6872488411fc73ebe17432cd2bf85180daf0"
+      "bytes": 2962,
+      "sha256": "486c9c06bab2f9a09ff17c0e32cf3f8ba9c42907cf10a980ff0c5a40b8130354"
     },
     {
       "path": ".gitignore",
@@ -49,8 +49,8 @@
     },
     {
       "path": "Dockerfile",
-      "bytes": 1614,
-      "sha256": "44d417552d54236a1cdec844ced06d5e4f21ee416ff42165c2161279d03f371e"
+      "bytes": 1540,
+      "sha256": "91d8a8ba86dc584e0ac879a345489ba364d6b40342d123f14581d1e303798370"
     },
     {
       "path": "LICENSE",
@@ -70,7 +70,7 @@
     {
       "path": "SBOM.cdx.json",
       "bytes": 1806,
-      "sha256": "7278b969859e2affe8ca466869c06ca00c05bb21636f15576ec06d7be4aba527"
+      "sha256": "e788b7aaf74afba9551ebe41e9dee25c89fe2e2f180744cd8e24e68f58ce7113"
     },
     {
       "path": "SECURITY.md",
@@ -174,8 +174,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/Dockerfile",
-      "bytes": 1614,
-      "sha256": "44d417552d54236a1cdec844ced06d5e4f21ee416ff42165c2161279d03f371e"
+      "bytes": 1540,
+      "sha256": "91d8a8ba86dc584e0ac879a345489ba364d6b40342d123f14581d1e303798370"
     },
     {
       "path": "packages/twin-agentbeats-purple/LICENSE",
@@ -214,8 +214,8 @@
     },
     {
       "path": "packages/twin-agentbeats-purple/ci/release-gate.yml",
-      "bytes": 2703,
-      "sha256": "c90cc9f96c01aefb3a296636decd6872488411fc73ebe17432cd2bf85180daf0"
+      "bytes": 2962,
+      "sha256": "486c9c06bab2f9a09ff17c0e32cf3f8ba9c42907cf10a980ff0c5a40b8130354"
     },
     {
       "path": "packages/twin-agentbeats-purple/docs/LOCAL_EVIDENCE.md",

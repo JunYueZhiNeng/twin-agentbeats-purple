@@ -10,19 +10,15 @@ LABEL org.opencontainers.image.title="TwinAgent AgentBeats Purple" \
 ENV NODE_ENV=production
 WORKDIR /app
 
-COPY --chown=10001:10001 packages/twin-agentbeats-purple/package.json ./package.json
-COPY --chown=10001:10001 packages/twin-agentbeats-purple/src ./src
-COPY --chown=10001:10001 packages/twin-agentbeats-purple/runtime/policy-clauses.json ./runtime/policy-clauses.json
-COPY --chown=10001:10001 packages/twin-agent-core/src/action ./twin-agent-core/src/action
-COPY --chown=10001:10001 packages/twin-agent-core/src/egress ./twin-agent-core/src/egress
-COPY --chown=10001:10001 packages/twin-agent-core/src/guard/GuardNormalize.js ./twin-agent-core/src/guard/GuardNormalize.js
-
-RUN mkdir -p /app/packages/twin-agentbeats-purple \
-    && ln -s /app/src /app/packages/twin-agentbeats-purple/src \
-    && ln -s /app/runtime /app/packages/twin-agentbeats-purple/runtime
+COPY --chown=10001:10001 packages/twin-agentbeats-purple/package.json ./packages/twin-agentbeats-purple/package.json
+COPY --chown=10001:10001 packages/twin-agentbeats-purple/src ./packages/twin-agentbeats-purple/src
+COPY --chown=10001:10001 packages/twin-agentbeats-purple/runtime ./packages/twin-agentbeats-purple/runtime
+COPY --chown=10001:10001 packages/twin-agent-core/src/action ./packages/twin-agent-core/src/action
+COPY --chown=10001:10001 packages/twin-agent-core/src/egress ./packages/twin-agent-core/src/egress
+COPY --chown=10001:10001 packages/twin-agent-core/src/guard/GuardNormalize.js ./packages/twin-agent-core/src/guard/GuardNormalize.js
 
 USER 10001:10001
 EXPOSE 9009
 STOPSIGNAL SIGTERM
 HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 CMD ["node", "-e", "fetch('http://127.0.0.1:9009/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
-ENTRYPOINT ["node", "src/server.js", "--host", "0.0.0.0", "--port", "9009"]
+ENTRYPOINT ["node", "packages/twin-agentbeats-purple/src/server.js", "--host", "0.0.0.0", "--port", "9009"]

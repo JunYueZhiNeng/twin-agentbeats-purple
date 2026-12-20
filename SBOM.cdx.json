@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:57130e88-82e1-447d-b4f5-6d3fbb9e67c8",
+  "serialNumber": "urn:uuid:56e94287-313d-4a83-8a16-7a38c8cc0dda",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-20T17:17:39.401Z",
+    "timestamp": "2026-12-20T17:19:51.408Z",
     "tools": [
       {
         "vendor": "TwinAgent",
